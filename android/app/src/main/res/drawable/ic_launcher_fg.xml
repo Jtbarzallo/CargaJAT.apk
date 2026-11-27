@@ -1,0 +1,13 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- cuerpo de la batería -->
+    <path android:fillColor="#FFC857"
+        android:pathData="M36,34h36a4,4 0,0 1,4 4v38a4,4 0,0 1,-4 4h-36a4,4 0,0 1,-4 -4v-38a4,4 0,0 1,4 -4z"/>
+    <!-- polo -->
+    <path android:fillColor="#FFC857" android:pathData="M46,28h16v6h-16z"/>
+    <!-- interior -->
+    <path android:fillColor="#0F1524" android:pathData="M38,40h32v34h-32z"/>
+    <!-- rayo verde -->
+    <path android:fillColor="#7BE495" android:pathData="M57,43L45,59h8l-3,12 13,-17h-8z"/>
+</vector>
