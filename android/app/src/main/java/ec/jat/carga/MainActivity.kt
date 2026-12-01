@@ -194,7 +194,7 @@ class MainActivity : Activity() {
         t4.addView(th); t4.addView(contHistorial)
         raiz.addView(t4)
 
-        setContentView(scroll)
+        Firma.poner(this, scroll, FONDO, TEXTO)
     }
 
     private fun refrescar() {

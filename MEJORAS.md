@@ -23,3 +23,4 @@
   Respaldo (regla JAT): cargadores, lo aprendido, ajustes e historial en Descargas/CargaJAT/respaldo_carga_jat.json
   (si ese archivo quedó de una instalación anterior y no se puede escribir, usa respaldo_carga_jat_2.json… _6).
   Se recupera con ⚙ → Recuperar respaldo.
+- [x] 2026-11-30: pedido de Jorge: firma de autor **JanOceans** (olas verdes, "Jan" en verde) con "JAT – Jorge Andrés Toledo · Cuenca, Ecuador · mes y año de desarrollo" al pie de la pantalla. Fija abajo en la pantalla principal (Nov 2026).
